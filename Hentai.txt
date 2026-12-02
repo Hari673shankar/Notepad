@@ -50,6 +50,7 @@ Imai Kaho
 Mary Tachibana
 Mitsuha Chiharu
 Mizuno Asahi
+Aimi Rika
 
 Indian: 
 Shraddha Kapoor - Stree
@@ -83,3 +84,6 @@ DLDSS-486
 DANDY-459
 SODS-088
 START-663
+START-111
+JUR-687
+DLDSS-587
